@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Seif 👋
 
-<!--
-**seifln/seifln** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning to be a backend.NET developer. Now I'm in the Advanced.NET Engineering Diploma at Simulation Academy.
 
-Here are some ideas to get you started:
+These days I'm getting better at my Git & GitHub workflow. I'm also building projects with my hands as I go deeper into C#, SQL Server and ASP.NET Core.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools I Use
+
+C# ·.NET · SQL Server · Git · GitHub · HTML · CSS · JavaScript
+
+### Reach Me
+
+- LinkedIn: https://www.linkedin.com/in/seif-khaled-7729aa274/
+
+- Email: seifkhaledabdelsalam@gmail.com
