@@ -5,7 +5,7 @@
 **`.NET Full Stack Web Developer` · `Microsoft Certified: Azure Database Administrator Associate`**  
 Cairo, Egypt · B.Sc. Business Information Systems — Helwan University *(GPA 3.5 / 4.0 · Excellent)*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Angular_19-111216?style=flat-square&logo=angular&logoColor=white)](https://github.com/seifln/seif-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Angular_22-111216?style=flat-square&logo=angular&logoColor=white)](https://github.com/seifln/seif-portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seif-khaled-dev/)
 [![Azure DBA](https://img.shields.io/badge/Microsoft_Certified-Azure_DBA_Associate-0078D4?style=flat-square&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-gb/users/seifeldenkhaledabdelsalamabdelfatt-4098/credentials/1ce6f7436df263e2)
 [![Email](https://img.shields.io/badge/Email-seifkhaledabdelsalam%40gmail.com-5E6AD2?style=flat-square&logo=gmail&logoColor=white)](mailto:seifkhaledabdelsalam@gmail.com)
